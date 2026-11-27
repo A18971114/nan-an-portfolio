@@ -1,8 +1,8 @@
 # Nan An · Engineering Portfolio
 
-## [打开在线作品集 · View Live Portfolio](https://a18971114.github.io/nan-an-portfolio/)
+## [View Live Portfolio](https://a18971114.github.io/nan-an-portfolio/)
 
-**点击上方链接即可浏览完整作品集，无需下载或安装。**
+**Click the link above to explore the full portfolio. No download or installation is required.**
 
 Explore my work in mechanical engineering, robotics, haptics, control, and mechanical computing, including project methods, results, images, and an experimental video.
 
@@ -21,6 +21,6 @@ Explore my work in mechanical engineering, robotics, haptics, control, and mecha
 
 ### How to open the portfolio
 
-在本仓库首页向下滚动，点击上方的 **“打开在线作品集 · View Live Portfolio”** 或预览图片，即可进入网站。网站中的项目卡片可打开各自的详情页。
+Scroll to the README on this repository's home page and click **View Live Portfolio** or the preview image to open the website. Select a project card on the website to view its detailed project page.
 
 The links above open the published GitHub Pages website. The file list in this repository contains the website's source files.
