@@ -2,27 +2,21 @@
 
 ## [View Live Portfolio](https://a18971114.github.io/nan-an-portfolio/)
 
-**Click the link above to explore the full portfolio. No download or installation is required.**
+I research robotic touch interfaces that bring physical contact into augmented reality. My long-term interest is learning through touch, including interactive experiences with historical objects and environments.
 
-Explore my work in mechanical engineering, robotics, haptics, control, and mechanical computing, including project methods, results, images, and an experimental video.
+[![Hybrid robotic touch rendering — open portfolio](hybrid-touch-system.png)](https://a18971114.github.io/nan-an-portfolio/)
 
-[![Hybrid robotic touch rendering — click to open the portfolio](hybrid-touch-system.png)](https://a18971114.github.io/nan-an-portfolio/)
+### Projects
 
-### Project pages
-
-| Project | Open project |
+| Project | Explore |
 | --- | --- |
-| Hybrid Robotic Touch Rendering | [System design, tracking results, and markerless calibration](https://a18971114.github.io/nan-an-portfolio/hybrid-touch.html) |
-| Mechanical Computing | [Reservoir optimization, mechanical modules, and ML-guided generation](https://a18971114.github.io/nan-an-portfolio/mechanical-computing.html) |
-| Magnetically Actuated Soft Materials | [Prototype, experiment video, and evaluation](https://a18971114.github.io/nan-an-portfolio/magnetic-materials.html) |
-| Differentiable Robot Kinematics with Needle | [Kinematics, simulation testbench, and calibration evaluation](https://a18971114.github.io/nan-an-portfolio/needle-kinematics.html) |
+| Hybrid Modular Robotic Touch Rendering | [Modular interface, parallel control, and visual registration](https://a18971114.github.io/nan-an-portfolio/hybrid-touch.html) |
+| Mechanical Reservoir Computing | [Topology search and modular mechanisms](https://a18971114.github.io/nan-an-portfolio/mechanical-computing.html) |
+| Magnetically Actuated Haptic Surfaces | [Material design and experiment video](https://a18971114.github.io/nan-an-portfolio/magnetic-materials.html) |
 | GoAERO Aircraft | [Power-system design and integration](https://a18971114.github.io/nan-an-portfolio/goaero-aircraft.html) |
+| Differentiable Robot Kinematics with Needle | [Kinematics, batch-runtime benchmarks, and UR5e calibration results](https://a18971114.github.io/nan-an-portfolio/needle-kinematics.html) |
+| Energy-Harvesting Robot | [Electrical/control upgrades and demonstration video](https://a18971114.github.io/nan-an-portfolio/gravity-robot.html) |
 
-**[View résumé (PDF)](https://a18971114.github.io/nan-an-portfolio/Nan_An_Resume.pdf)**
+**[Download original CV (PDF)](https://a18971114.github.io/nan-an-portfolio/Nan_An_Resume.pdf)**
 
-### How to open the portfolio
-
-Scroll to the README on this repository's home page and click **View Live Portfolio** or the preview image to open the website. Select a project card on the website to view its detailed project page.
-
-The links above open the published GitHub Pages website. The file list in this repository contains the website's source files.
-
+Open **View Live Portfolio** to browse the website. The repository file list contains the source files.

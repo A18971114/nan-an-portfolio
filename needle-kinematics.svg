@@ -12,10 +12,10 @@
 <path d="M377 166 H423 M400 143 V189" stroke="#d8b36a" stroke-width="2"/>
 <g fill="#aeb5bf" font-size="17"><text x="127" y="275">q</text><text x="154" y="199">L₁</text><text x="263" y="225">L₂</text><text x="365" y="233">L₃</text><text x="323" y="132">Observed tool tip</text></g>
 <text x="46" y="395" fill="#f7f5f1" font-size="18">Known joint geometry · Unknown offset lengths</text>
-<text x="46" y="427" fill="#aeb5bf" font-size="16">Conceptual serial chain; not a robot screenshot.</text>
+<text x="46" y="427" fill="#aeb5bf" font-size="16">Serial-chain schematic with estimated lengths.</text>
 <g fill="#1f232b" stroke="#414650"><rect x="520" y="139" width="433" height="77" rx="14"/><rect x="520" y="247" width="433" height="77" rx="14"/><rect x="520" y="355" width="433" height="77" rx="14"/></g>
 <g fill="#e76579" font-size="18" font-weight="700"><text x="544" y="170">01  CAPTURE</text><text x="544" y="278">02  FIT</text><text x="544" y="386">03  VALIDATE</text></g>
 <g fill="#f3efe8" font-size="17"><text x="544" y="198">MuJoCo joint states + tip positions</text><text x="544" y="306">Needle autodiff + Adam on log lengths</text><text x="544" y="414">Held-out trajectory + NumPy reference</text></g>
 <g stroke="#d8b36a" stroke-width="2" fill="none"><path d="M736 219 V239 l-5 -7 M736 239 l5 -7"/><path d="M736 327 V347 l-5 -7 M736 347 l5 -7"/></g>
-<text x="46" y="484" fill="#aeb5bf" font-size="16">Simulation study · Observable serial chains · Hardware validation remains future work</text>
+<text x="46" y="484" fill="#aeb5bf" font-size="16">Simulation testbench · Observable serial chains · Paired calibration studies</text>
 </g></svg>
