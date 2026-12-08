@@ -410,7 +410,7 @@ h2 { margin:0; font-size:clamp(2.25rem,4vw,4.1rem); line-height:1.07; letter-spa
           <p class="section-kicker">Selected work</p>
           <h2>Projects and research</h2>
         </div>
-        <p>Five projects and two industry experiences show my contributions to robotics, computation, and mechanical design. Open the project pages for methods, results, and supporting media.</p>
+        <p>Six projects and two industry experiences show my contributions to robotics, computation, and mechanical design. Open the project pages for methods, results, and supporting media.</p>
       </div>
 
       <div class="project-grid">
@@ -452,7 +452,7 @@ h2 { margin:0; font-size:clamp(2.25rem,4vw,4.1rem); line-height:1.07; letter-spa
           <div class="project-body">
             <p class="project-type">Graduate Research · Carnegie Mellon University</p>
             <h3><a href="magnetic-materials.html" style="text-decoration:none">Material Surface Texture Simulation</a></h3>
-            <p class="project-summary">A reconfigurable surface must change shape and maintain the desired texture. In Prof. Majidi’s group, I am developing a thermally tunable, magnetically actuated unit cell for texture simulation. I investigate magnetized silicone rubber and how heating changes polymer behavior and mechanical properties. The unit cell remains under development, with deformation and retention performance still to be documented. Its goal is a reconfigurable surface for physical touch feedback.</p>
+            <p class="project-summary">A reconfigurable surface must change shape and maintain the desired texture. In Prof. Majidi’s group, I am developing a thermally tunable, magnetically actuated unit cell for texture simulation. I investigate magnetized silicone rubber and how heating changes polymer behavior and mechanical properties. Tests demonstrated magnetic deformation and shape retention after cooling. The report estimated about 0.01 Hz actuation, while twisting and slow cooling limited repeated operation. The prototype establishes the principle and identifies the response speed needed for a practical haptic surface.</p>
             <div class="project-tags"><span>Materials</span><span>Magnetic Actuation</span><span>Texture Simulation</span></div>
             <div class="project-facts compact">
               <div><span>Role</span><p>Research participant · Prof. Majidi · Sep 2025–present</p></div>
@@ -475,6 +475,21 @@ h2 { margin:0; font-size:clamp(2.25rem,4vw,4.1rem); line-height:1.07; letter-spa
             </div>
           
           <div class="hero-actions"><a class="button secondary" href="goaero-aircraft.html">View project details</a></div>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-visual visual-computing" role="img" aria-label="Conceptual workflow for differentiable robot calibration"><img src="needle-kinematics.svg" alt="Conceptual robot chain and capture, fit, and validation workflow" style="display:block;width:100%;height:auto;position:relative;z-index:1"></div>
+          <div class="project-body">
+            <p class="project-type">Robotics Software · Differentiable Modeling</p>
+            <h3><a href="needle-kinematics.html" style="text-decoration:none">Differentiable Robot Kinematics with Needle</a></h3>
+            <p class="project-summary">Robot calibration depends on knowing which dimensions motion observations can reveal. I developed a differentiable kinematics extension and browser testbench that uses MuJoCo tool-tip observations to estimate selected link lengths with Needle. The system combines product-of-exponentials modeling, gradient-based fitting, and a synchronized fitted replica. Separate validation poses and a NumPy reference help evaluate the estimates. For the UR5e preset, one indistinguishable offset is fixed so that five remaining offsets can be estimated. The work supports reproducible simulation studies; physical-robot calibration accuracy remains to be established.</p>
+            <div class="project-tags"><span>Robot Kinematics</span><span>Automatic Differentiation</span><span>Parameter Identification</span></div>
+            <div class="project-facts compact">
+              <div><span>Contribution</span><p>Kinematics extension, calibration workflow, and interactive simulation testbench.</p></div>
+              <div><span>Evaluation</span><p>Held-out tip-position error, length error, and observation conditioning; simulation scope.</p></div>
+            </div>
+            <div class="hero-actions"><a class="button secondary" href="needle-kinematics.html">View project details</a></div>
           </div>
         </article>
 
@@ -546,7 +561,7 @@ h2 { margin:0; font-size:clamp(2.25rem,4vw,4.1rem); line-height:1.07; letter-spa
               <h4>Education</h4>
               <div class="resume-entry"><strong>Carnegie Mellon University</strong><span>2025–2026</span><p>M.S. in Mechanical Engineering</p></div>
               <div class="resume-entry"><strong>Rensselaer Polytechnic Institute</strong><span>2021–2024</span><p>B.S. in Mechanical Engineering · GPA 3.71/4.0</p></div>
-              <h4>Research</h4>
+              <h4>Research and Projects</h4><div class="resume-entry"><strong>Differentiable Robot Kinematics with Needle</strong><p>Product-of-exponentials modeling, MuJoCo simulation, gradient-based link-length fitting, and held-out validation.</p></div>
               <div class="resume-entry"><strong>Hybrid Robotic Touch Rendering</strong><p>Prof. Majidi · Mar 2026–present. Robotic touch interface; reported parallel control at 46–49 Hz and continuous-surface accepted-target success of 93.0% physical / 94.6% virtual. Tunable texture research since Sep 2025.</p></div>
               <div class="resume-entry"><strong>Mechanical Computing Systems</strong><p>Prof. Wang · Sep 2025–May 2026. Experiments, genetic algorithms, and quality-diversity methods for mechanical computing topologies.</p></div>
             </div>
@@ -585,3 +600,4 @@ h2 { margin:0; font-size:clamp(2.25rem,4vw,4.1rem); line-height:1.07; letter-spa
   </footer>
 </body>
 </html>
+
